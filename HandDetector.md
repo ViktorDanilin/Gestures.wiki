@@ -1,5 +1,3 @@
-Welcome to the Gestures wiki!
-# Program description
 ## SignRecognizer.py
 Программа используется для выделения из кадра руки, что упрощает дальнейшую работу с жестами. Аналог данной программы представлен в библиотеке CVZone
 ```python
