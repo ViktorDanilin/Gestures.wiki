@@ -1,6 +1,6 @@
 Welcome to the Gestures wiki!
 # Program description
-`` SignRecognizer
+```
 # Импортировать необходимые библиотеки
 import cv2
 import numpy as np
@@ -88,4 +88,4 @@ while True:
 # Освободить видеозахват и закрыть окна
 cap.release()
 cv2.destroyAllWindows()
-``
+```
