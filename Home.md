@@ -1,6 +1,6 @@
 Welcome to the Gestures wiki!
 # Program description
-```
+```python
 # Импортировать необходимые библиотеки
 import cv2
 import numpy as np
